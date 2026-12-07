@@ -1,0 +1,6 @@
+<sdnList>
+<publshInformation><Publish_Date>01/01/2026</Publish_Date></publshInformation>
+<sdnEntry><uid>1001</uid><lastName>TEST, Person</lastName><sdnType>Individual</sdnType><akaList><aka><uid>3001</uid><type>a.k.a.</type><category>strong</category><lastName>TEST, P</lastName></aka></akaList></sdnEntry>
+<sdnEntry><uid>1002</uid><lastName>TEST ENTITY ONE</lastName><sdnType>Entity</sdnType><akaList><aka><uid>3002</uid><type>f.k.a.</type><category>strong</category><lastName>TEST ENTITY UNO</lastName></aka></akaList></sdnEntry>
+<sdnEntry><uid>1003</uid><lastName>TEST VESSEL ONE</lastName><sdnType>Vessel</sdnType></sdnEntry>
+</sdnList>

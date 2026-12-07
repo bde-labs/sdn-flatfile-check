@@ -1,0 +1,5 @@
+<sdnList>
+<sdnEntry><uid>1001</uid><sdnType>Individual</sdnType><akaList><aka><uid>3001</uid><category>strong</category><lastName>TEST, P</lastName></aka><aka><uid>3002</uid><category>weak</category><lastName>TEST, Q</lastName></aka></akaList></sdnEntry>
+<sdnEntry><uid>1005</uid><sdnType>Individual</sdnType></sdnEntry>
+<sdnEntry><uid>1006</uid><sdnType>Entity</sdnType></sdnEntry>
+</sdnList>

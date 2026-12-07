@@ -1,0 +1,6 @@
+ent_num,SDN_Name,SDN_Type,Program,Title,Call_Sign,Vess_type,Tonnage,GRT,Vess_flag,Vess_owner,Remarks
+1001,"TEST, Person","individual","TESTPROG",-0-,-0-,-0-,-0-,-0-,-0-,-0-,"Invented person one"
+1002,"TEST ENTITY ONE",-0-,"TESTPROG",-0-,-0-,-0-,-0-,-0-,-0-,-0-,"Invented entity one"
+1002,"TEST DUPLICATE",-0-,"TESTPROG",-0-,-0-,-0-,-0-,-0-,-0-,-0-,"Invented duplicate"
+1004,"TEST SHORT ROW","individual","TESTPROG"
+1005,"TEST ENTITY TWO",-0-,"TESTPROG",-0-,-0-,-0-,-0-,-0-,-0-,-0-,"Invented entity two"
